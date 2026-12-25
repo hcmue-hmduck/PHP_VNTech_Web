@@ -9,7 +9,6 @@ use Illuminate\Support\Facades\Auth;
 
 use App\Models\ProductVariant;
 use Illuminate\Support\Facades\Http;
-use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use App\Models\UserAddress;
 use App\Models\Voucher;
@@ -118,8 +117,6 @@ class PaymentController extends Controller
         if (isset($result['payUrl'])) {
             return redirect()->away($result['payUrl']);
         }
-
-        dd($result);
 
         return redirect()->route('order_detail.view', ['ma_don_hang' => $maDonHang])
             ->with('error', $result['message'] ?? 'Không thể tạo thanh toán MoMo, vui lòng thử lại.');

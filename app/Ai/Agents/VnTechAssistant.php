@@ -110,7 +110,6 @@ class VnTechAssistant implements Agent, Conversational, HasProviderOptions, HasT
 
     public function providerOptions(Lab|string $provider): array
     {
-        // console_log(['toolChoie:' => $this->toolChoice]);
         if ($this->toolChoice === null) {
             return [];
         }

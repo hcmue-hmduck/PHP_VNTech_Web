@@ -16,7 +16,6 @@ use App\Models\Notification;
 use App\Models\Review;
 use App\OrderStatus;
 use Illuminate\Support\Facades\Auth;
-use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 
 class OrderController extends Controller

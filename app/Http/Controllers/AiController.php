@@ -78,7 +78,7 @@ class AiController extends Controller
                 'id' => $request->session()->getId() ?: 'guest_' . md5($request->ip() ?? '')
             ];
 
-            $conversationId = $data['conversation_id'];
+            $conversationId = $data['conversation_id'] ?? null;
 
             if (!$conversationId) {
                 $conversationId = $store->latestConversationId($user->id);

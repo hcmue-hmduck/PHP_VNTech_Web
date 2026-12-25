@@ -3,7 +3,6 @@ namespace App\Http\Controllers;
 use App\Models\Product;
 use App\Models\ProductVariant;
 use App\Models\FlashSales;
-use App\Models\FlashSaleItem;
 use App\Models\Brand;
 use App\Models\Category;
 use App\Models\BannerImage;

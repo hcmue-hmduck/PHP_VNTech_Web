@@ -5,7 +5,6 @@ namespace App\Http\Controllers;
 use App\Models\FlashSaleItem;
 use App\Models\FlashSales;
 use App\Models\Product;
-use App\Models\ProductVariant;
 
 use Illuminate\Http\Request;
 

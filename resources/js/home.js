@@ -1,5 +1,4 @@
 function initHomePage() {
-    console.log('home.js loaded');
 
     // Lucide icons
     if (window.lucide) {

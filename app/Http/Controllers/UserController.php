@@ -92,8 +92,6 @@ class UserController extends Controller
             'bio'           => 'nullable|string',
         ]);
 
-        console_log(['request' => $data]);
-
         if (!empty($data['password'])) {
             $data['password'] = Hash::make($data['password']);
         } else {

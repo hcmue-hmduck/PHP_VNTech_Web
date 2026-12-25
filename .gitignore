@@ -1,33 +1,48 @@
-*.log
-.DS_Store
-.env
-.env.backup
-.env.production
-.phpactor.json
-.phpunit.result.cache
-/.codex
-/.cursor/
-/.idea
-/.nova
-/.phpunit.cache
-/.vscode
-/.zed
-/auth.json
+# Dependencies
 /node_modules
+/vendor
+
+# Build output
 /public/build
 /public/hot
 /public/storage
+/bootstrap/cache/*.php
+
+# Environment (chỉ commit .env.example)
+.env
+.env.*
+*.env
+!.env.example
+auth.json
+
+# Laravel runtime
 /storage/*.key
 /storage/pail
-/vendor
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+database/*.sqlite
+
+# IDE / OS
+/.codex
+/.cursor
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
 _ide_helper.php
 Homestead.json
 Homestead.yaml
+.DS_Store
 Thumbs.db
+
+# Tài liệu báo cáo cá nhân (chỉ lưu local)
 RDoc.md
 RKichBanDemoVNTech.md
 DacTaUC.md
-ScriptDB.sql
+DacTaDB.md
 SQ.md
 SQ_Mermaid.md
-DacTaDB.md
+KichBanDB.text
+ScriptDB.sql

@@ -254,7 +254,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Mất kết nối đến máy chủ. Vui lòng thử lại sau.",
                 "error",
             );
-            console.log(err);
+            console.error(err);
         } finally {
             setLoading(false);
             inputField.focus();
